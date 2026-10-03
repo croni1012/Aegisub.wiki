@@ -12,6 +12,9 @@ A projekt azért készült, hogy megkönnyítse a fansubbolást vagy akár olyan
 
 ### Videók, hozzárendelt fájlok
 
+#### MKV betöltés
+a fájl menüben betölthető az MKV videó egyben felirattal, videóval egy kattintással
+
 - **<ins>MKV betöltés</ins>**: a fájl menüben betölthető az MKV videó egyben felirattal, videóval egy kattintással
 - **<ins>Gyors videóbetöltés</ins>**: `video/open/recent` parancs a legutóbbi videó betöltéséhez
 - **<ins>Utólagos betöltés</ins>**: a felirat menüből elérhető az aktuális fájlhoz tartozó videó/audió betöltése utólag
