@@ -5,5 +5,3 @@ A `Beállítások → Általános → Forrásmappák` résznél megadhatsz mapp�
 > Ha a feliratban található útvonalon létezik a hozzárendelt videó/audió, akkor az élvez elsőbbséget.
 
 ![Példa](https://raw.githubusercontent.com/wiki/croni1012/Aegisub/images/source-folders.jpg)
-
-[Vissza](https://github.com/croni1012/Aegisub/wiki/Aegisub----nyaa%27s-edition----%C3%BAtmutat%C3%B3)
