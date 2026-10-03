@@ -1,4 +1,4 @@
-[Új funkciók](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s)
+[Új funkciók](https://github.com/croni1012/Aegisub/wiki/Aegisub----nyaa%27s-edition----%C3%BAtmutat%C3%B3)
 
 **Hol találod:** Formázás → Glitch effekt.
 
@@ -26,4 +26,4 @@ Glitch effekt hozzáadása, szerkesztése és animálása.
 - [Gradient](https://github.com/croni1012/Aegisub/wiki/Sz%C3%ADn%C3%A1tmenet)
 - [Szövegdoboz](https://github.com/croni1012/Aegisub/wiki/Sz%C3%B6vegdoboz)
 
-[Vissza a funkciójegyzékhez](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s)
+[Vissza a funkciójegyzékhez](https://github.com/croni1012/Aegisub/wiki/Aegisub----nyaa%27s-edition----%C3%BAtmutat%C3%B3)

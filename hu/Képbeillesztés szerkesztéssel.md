@@ -1,4 +1,4 @@
-[Új funkciók](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s)
+[Új funkciók](https://github.com/croni1012/Aegisub/wiki/Aegisub----nyaa%27s-edition----%C3%BAtmutat%C3%B3)
 
 **Hol találod:** Formázás → Képbeillesztés → Szerkesztéssel.
 
@@ -27,4 +27,4 @@ Kép szerkesztése az aktuális képkockán, majd képmaszkként való beilleszt
 - [Maszkok](https://github.com/croni1012/Aegisub/wiki/Maszk-l%C3%A9trehoz%C3%A1sa%2C-szerkeszt%C3%A9se-%C3%A9s-AI-s-elt%C3%A1vol%C3%ADt%C3%A1s)
 - [Glitch effekt](https://github.com/croni1012/Aegisub/wiki/Glitch-effekt)
 
-[Vissza a funkciójegyzékhez](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s)
+[Vissza a funkciójegyzékhez](https://github.com/croni1012/Aegisub/wiki/Aegisub----nyaa%27s-edition----%C3%BAtmutat%C3%B3)

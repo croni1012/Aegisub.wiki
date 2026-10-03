@@ -6,4 +6,4 @@ Kereséskor lehet kis- és nagybetű megközelítéssel, teljes szöveggel és r
 
 ![Példa](https://raw.githubusercontent.com/wiki/croni1012/Aegisub/images/find-in-folder.jpg)
 
-[Vissza](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s)
+[Vissza](https://github.com/croni1012/Aegisub/wiki/Aegisub----nyaa%27s-edition----%C3%BAtmutat%C3%B3)

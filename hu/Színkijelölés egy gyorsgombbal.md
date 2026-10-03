@@ -1,4 +1,4 @@
-[Új funkciók](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s)
+[Új funkciók](https://github.com/croni1012/Aegisub/wiki/Aegisub----nyaa%27s-edition----%C3%BAtmutat%C3%B3)
 
 **Hol találod:** Videó-előnézet; a színkijelölő parancsokhoz rendelt gyorsbillentyűk.
 
@@ -30,4 +30,4 @@ Színmintavétel, nagyított nézet és jelenethez igazított színváltás.
 
 - [Pipetta mód](https://github.com/croni1012/Aegisub/wiki/Pipetta-m%C3%B3d-%C3%B6sszetett-kijel%C3%B6l%C3%A9sekhez)
 
-[Vissza a funkciójegyzékhez](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s)
+[Vissza a funkciójegyzékhez](https://github.com/croni1012/Aegisub/wiki/Aegisub----nyaa%27s-edition----%C3%BAtmutat%C3%B3)

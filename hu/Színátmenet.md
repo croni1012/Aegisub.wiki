@@ -1,4 +1,4 @@
-[Új funkciók](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s)
+[Új funkciók](https://github.com/croni1012/Aegisub/wiki/Aegisub----nyaa%27s-edition----%C3%BAtmutat%C3%B3)
 
 **Hol találod:** Formázás → Gradient.
 
@@ -29,4 +29,4 @@ Színátmenet készítése, beállítása és mozgó effektként való használa
 - [Motion és Auto motion](https://github.com/croni1012/Aegisub/wiki/Motion-%C3%A9s-Auto-motion)
 - [Glitch effekt](https://github.com/croni1012/Aegisub/wiki/Glitch-effekt)
 
-[Vissza a funkciójegyzékhez](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s)
+[Vissza a funkciójegyzékhez](https://github.com/croni1012/Aegisub/wiki/Aegisub----nyaa%27s-edition----%C3%BAtmutat%C3%B3)

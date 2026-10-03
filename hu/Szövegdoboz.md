@@ -1,4 +1,4 @@
-[Új funkciók](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s)
+[Új funkciók](https://github.com/croni1012/Aegisub/wiki/Aegisub----nyaa%27s-edition----%C3%BAtmutat%C3%B3)
 
 **Hol találod:** Formázás → Szövegdoboz.
 
@@ -29,4 +29,4 @@ Szövegdoboz létrehozása, formázása és elhelyezése a videón.
 - [Transzformáció](https://github.com/croni1012/Aegisub/wiki/Photoshop-szer%C5%B1-transzform%C3%A1ci%C3%B3k)
 - [Gradient](https://github.com/croni1012/Aegisub/wiki/Sz%C3%ADn%C3%A1tmenet)
 
-[Vissza a funkciójegyzékhez](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s)
+[Vissza a funkciójegyzékhez](https://github.com/croni1012/Aegisub/wiki/Aegisub----nyaa%27s-edition----%C3%BAtmutat%C3%B3)

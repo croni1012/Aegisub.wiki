@@ -1,6 +1,6 @@
 # Aegisub -- nyaa's edition
 
-[English](https://github.com/croni1012/Aegisub/wiki/Home) | [Magyar](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s)
+[English](https://github.com/croni1012/Aegisub/wiki/Home) | [Magyar](https://github.com/croni1012/Aegisub/wiki/Aegisub----nyaa%27s-edition----%C3%BAtmutat%C3%B3)
 
 New and enhanced features covered by the original extended guide. Choose a menu or workspace, then follow a feature link.
 

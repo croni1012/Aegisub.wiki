@@ -1,4 +1,4 @@
-[Új funkciók](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s)
+[Új funkciók](https://github.com/croni1012/Aegisub/wiki/Aegisub----nyaa%27s-edition----%C3%BAtmutat%C3%B3)
 
 **Hol találod:** Videó vizuális eszköztára.
 
@@ -25,6 +25,6 @@ Jobb kattintás nyomva tartására eltűnnek a vizuális jelölések.
 ## Kapcsolódó funkciók
 
 - [Transzformáció](https://github.com/croni1012/Aegisub/wiki/Photoshop-szer%C5%B1-transzform%C3%A1ci%C3%B3k)
-- [Sorok elrejtése](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s#formázóknak)
+- [Sorok elrejtése](https://github.com/croni1012/Aegisub/wiki/Aegisub----nyaa%27s-edition----%C3%BAtmutat%C3%B3#formázóknak)
 
-[Vissza a funkciójegyzékhez](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s)
+[Vissza a funkciójegyzékhez](https://github.com/croni1012/Aegisub/wiki/Aegisub----nyaa%27s-edition----%C3%BAtmutat%C3%B3)

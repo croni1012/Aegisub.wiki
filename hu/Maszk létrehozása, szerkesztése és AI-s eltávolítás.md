@@ -1,4 +1,4 @@
-[Új funkciók](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s)
+[Új funkciók](https://github.com/croni1012/Aegisub/wiki/Aegisub----nyaa%27s-edition----%C3%BAtmutat%C3%B3)
 
 **Hol találod:** Videó vizuális eszköztára → Maszk / Maszk szerkesztése.
 
@@ -34,4 +34,4 @@ Az AI-alapú felismeréshez vagy eltávolításhoz Cloudinary-kapcsolat szüksé
 - [Pipetta mód](https://github.com/croni1012/Aegisub/wiki/Pipetta-m%C3%B3d-%C3%B6sszetett-kijel%C3%B6l%C3%A9sekhez)
 - [Képbeillesztés szerkesztéssel](https://github.com/croni1012/Aegisub/wiki/K%C3%A9pbeilleszt%C3%A9s-szerkeszt%C3%A9ssel)
 
-[Vissza a funkciójegyzékhez](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s)
+[Vissza a funkciójegyzékhez](https://github.com/croni1012/Aegisub/wiki/Aegisub----nyaa%27s-edition----%C3%BAtmutat%C3%B3)
