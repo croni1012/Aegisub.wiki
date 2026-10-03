@@ -1,4 +1,4 @@
-[New features](https://github.com/croni1012/Aegisub/wiki/Home) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Pipetta-m%C3%B3d-%C3%B6sszetett-kijel%C3%B6l%C3%A9sekhez)
+[New features](https://github.com/croni1012/Aegisub/wiki/Introduction) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Pipetta-m%C3%B3d-%C3%B6sszetett-kijel%C3%B6l%C3%A9sekhez)
 
 **Where to find it:** Vector clip → Eyedropper mode.
 
@@ -31,4 +31,4 @@ Automatically select characters and image regions.
 - [Vector clipping](https://github.com/croni1012/Aegisub/wiki/Selections%2C-brushes%2C-and-multi-line-editing)
 - [Masks](https://github.com/croni1012/Aegisub/wiki/Create%2C-edit%2C-and-generate-masks-with-AI)
 
-[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Home)
+[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Introduction)

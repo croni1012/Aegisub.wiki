@@ -1,4 +1,4 @@
-[New features](https://github.com/croni1012/Aegisub/wiki/Home) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s#formázóknak)
+[New features](https://github.com/croni1012/Aegisub/wiki/Introduction) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s#formázóknak)
 
 **Where to find it:** Automation; the shortcut assigned to am/last.
 
@@ -12,4 +12,4 @@ Press the assigned key twice quickly to open a list of recently used script acti
 
 - `am/last`
 
-[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Home)
+[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Introduction)

@@ -1,4 +1,4 @@
-[New features](https://github.com/croni1012/Aegisub/wiki/Home) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Kijel%C3%B6l%C3%A9s%2C-ecset-%C3%A9s-t%C3%B6bbsoros-szerkeszt%C3%A9s)
+[New features](https://github.com/croni1012/Aegisub/wiki/Introduction) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Kijel%C3%B6l%C3%A9s%2C-ecset-%C3%A9s-t%C3%B6bbsoros-szerkeszt%C3%A9s)
 
 **Where to find it:** Video visual toolbar → Vector clip / rectangular clip.
 
@@ -28,4 +28,4 @@ Expand or reduce the selected area with a brush.
 - [Eyedropper mode](https://github.com/croni1012/Aegisub/wiki/Pipette-mode-for-complex-selections)
 - [Masks](https://github.com/croni1012/Aegisub/wiki/Create%2C-edit%2C-and-generate-masks-with-AI)
 
-[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Home)
+[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Introduction)

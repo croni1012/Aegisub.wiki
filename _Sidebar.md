@@ -1,4 +1,4 @@
-[Introduction](https://github.com/croni1012/Aegisub/wiki/)
+[Introduction](https://github.com/croni1012/Aegisub/wiki/Introduction)
 
 [Downloads](https://github.com/croni1012/Aegisub/releases)
 

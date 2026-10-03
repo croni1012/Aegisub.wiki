@@ -1,4 +1,4 @@
-[New features](https://github.com/croni1012/Aegisub/wiki/Home) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s#apróbb-javítások)
+[New features](https://github.com/croni1012/Aegisub/wiki/Introduction) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s#apróbb-javítások)
 
 **Where to find it:** Timing, video loading, and video preview.
 
@@ -18,4 +18,4 @@
 - [Source lines and MKV](https://github.com/croni1012/Aegisub/wiki/Source-lines-and-convenient-MKV-loading)
 - [Brightness and playback](https://github.com/croni1012/Aegisub/wiki/Brightness-and-playback-speed)
 
-[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Home)
+[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Introduction)

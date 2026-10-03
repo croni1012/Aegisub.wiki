@@ -1,4 +1,4 @@
-[New features](https://github.com/croni1012/Aegisub/wiki/Home) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Photoshop-szer%C5%B1-transzform%C3%A1ci%C3%B3k)
+[New features](https://github.com/croni1012/Aegisub/wiki/Introduction) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Photoshop-szer%C5%B1-transzform%C3%A1ci%C3%B3k)
 
 **Where to find it:** Typesetting → Transform.
 
@@ -85,4 +85,4 @@ Using four points and the yellow reference rectangle.
 - [Motion and Auto motion](https://github.com/croni1012/Aegisub/wiki/Motion-and-Auto-motion)
 - [Text box](https://github.com/croni1012/Aegisub/wiki/Text-box)
 
-[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Home)
+[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Introduction)

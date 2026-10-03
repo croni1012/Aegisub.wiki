@@ -1,4 +1,4 @@
-[New features](https://github.com/croni1012/Aegisub/wiki/Home) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s#felület)
+[New features](https://github.com/croni1012/Aegisub/wiki/Introduction) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s#felület)
 
 **Where to find it:** Brightness and speed controls in the video pane.
 
@@ -16,4 +16,4 @@ Set playback speed between 0.25× and 10×. Audio follows the video speed. Suppo
 
 - [Hide subtitle lines](https://github.com/croni1012/Aegisub/wiki/Hide-all-subtitle-lines-or-masks-only)
 
-[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Home)
+[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Introduction)

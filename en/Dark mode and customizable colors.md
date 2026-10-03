@@ -1,4 +1,4 @@
-[New features](https://github.com/croni1012/Aegisub/wiki/Home) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Dark-m%C3%B3d)
+[New features](https://github.com/croni1012/Aegisub/wiki/Introduction) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Dark-m%C3%B3d)
 
 **Where to find it:** Settings → Interface; color settings.
 
@@ -27,4 +27,4 @@ Dark mode, new icons, and custom interface colors.
 
 - [Font picker](https://github.com/croni1012/Aegisub/wiki/Very-fast-font-picker-with-live-preview)
 
-[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Home)
+[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Introduction)

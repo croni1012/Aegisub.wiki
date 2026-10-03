@@ -1,4 +1,4 @@
-[New features](https://github.com/croni1012/Aegisub/wiki/Home) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s#munkafolyamat)
+[New features](https://github.com/croni1012/Aegisub/wiki/Introduction) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s#munkafolyamat)
 
 **Where to find it:** Subtitle grid → right-click → Change text; text editor context menu.
 
@@ -24,4 +24,4 @@ Use the context menu to comment or restore a text selection. The shortcut comman
 - [Gradient](https://github.com/croni1012/Aegisub/wiki/Gradient)
 - [Font picker](https://github.com/croni1012/Aegisub/wiki/Very-fast-font-picker-with-live-preview)
 
-[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Home)
+[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Introduction)

@@ -1,4 +1,4 @@
-[New features](https://github.com/croni1012/Aegisub/wiki/Home) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Glitch-effekt)
+[New features](https://github.com/croni1012/Aegisub/wiki/Introduction) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Glitch-effekt)
 
 **Where to find it:** Typesetting → Glitch effect.
 
@@ -26,4 +26,4 @@ Add, edit, and animate a glitch effect.
 - [Gradient](https://github.com/croni1012/Aegisub/wiki/Gradient)
 - [Text box](https://github.com/croni1012/Aegisub/wiki/Text-box)
 
-[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Home)
+[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Introduction)

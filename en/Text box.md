@@ -1,4 +1,4 @@
-[New features](https://github.com/croni1012/Aegisub/wiki/Home) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Sz%C3%B6vegdoboz)
+[New features](https://github.com/croni1012/Aegisub/wiki/Introduction) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Sz%C3%B6vegdoboz)
 
 **Where to find it:** Typesetting → Textbox.
 
@@ -29,4 +29,4 @@ Create, format, and position a text box directly on the video.
 - [Transformations](https://github.com/croni1012/Aegisub/wiki/Photoshop-style-transformations)
 - [Gradient](https://github.com/croni1012/Aegisub/wiki/Gradient)
 
-[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Home)
+[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Introduction)

@@ -1,4 +1,4 @@
-[New features](https://github.com/croni1012/Aegisub/wiki/Home) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s#formázóknak)
+[New features](https://github.com/croni1012/Aegisub/wiki/Introduction) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s#formázóknak)
 
 **Where to find it:** Subtitle grid; fold actions in the Subtitle menu.
 
@@ -22,4 +22,4 @@ Select a complete fold with `Ctrl`; copied folds preserve their state in another
 - [Masks](https://github.com/croni1012/Aegisub/wiki/Create%2C-edit%2C-and-generate-masks-with-AI)
 - [Gradient](https://github.com/croni1012/Aegisub/wiki/Gradient)
 
-[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Home)
+[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Introduction)

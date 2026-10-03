@@ -1,4 +1,4 @@
-[New features](https://github.com/croni1012/Aegisub/wiki/Home) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Motion-%C3%A9s-Auto-motion)
+[New features](https://github.com/croni1012/Aegisub/wiki/Introduction) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Motion-%C3%A9s-Auto-motion)
 
 **Where to find it:** Typesetting → Motion.
 
@@ -35,4 +35,4 @@ Handle basic motion tracking more quickly and comfortably.
 - [Transformations](https://github.com/croni1012/Aegisub/wiki/Photoshop-style-transformations)
 - [Masks](https://github.com/croni1012/Aegisub/wiki/Create%2C-edit%2C-and-generate-masks-with-AI)
 
-[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Home)
+[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Introduction)

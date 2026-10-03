@@ -1,4 +1,4 @@
-[New features](https://github.com/croni1012/Aegisub/wiki/Home) · [Magyar](https://github.com/croni1012/Aegisub/wiki/K%C3%A9pbeilleszt%C3%A9s-szerkeszt%C3%A9ssel)
+[New features](https://github.com/croni1012/Aegisub/wiki/Introduction) · [Magyar](https://github.com/croni1012/Aegisub/wiki/K%C3%A9pbeilleszt%C3%A9s-szerkeszt%C3%A9ssel)
 
 **Where to find it:** Typesetting → Image insert → With editing.
 
@@ -27,4 +27,4 @@ Edit the current frame and insert the result as an image mask.
 - [Masks](https://github.com/croni1012/Aegisub/wiki/Create%2C-edit%2C-and-generate-masks-with-AI)
 - [Glitch effect](https://github.com/croni1012/Aegisub/wiki/Glitch-effect)
 
-[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Home)
+[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Introduction)

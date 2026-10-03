@@ -1,4 +1,4 @@
-[New features](https://github.com/croni1012/Aegisub/wiki/Home) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Alakzatok-%C3%A9s-szabadk%C3%A9zi-rajzok)
+[New features](https://github.com/croni1012/Aegisub/wiki/Introduction) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Alakzatok-%C3%A9s-szabadk%C3%A9zi-rajzok)
 
 **Where to find it:** Video visual toolbar → Shapes.
 
@@ -26,4 +26,4 @@ Filled, outlined, rounded, and freehand shapes.
 - [Masks](https://github.com/croni1012/Aegisub/wiki/Create%2C-edit%2C-and-generate-masks-with-AI)
 - [Visual tools](https://github.com/croni1012/Aegisub/wiki/Improved-visual-tools)
 
-[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Home)
+[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Introduction)
