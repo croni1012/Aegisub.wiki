@@ -1,4 +1,4 @@
-[Új funkciók](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s) · [English](https://github.com/croni1012/Aegisub/wiki/Pipette-mode-for-complex-selections)
+[Új funkciók](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s)
 
 **Hol találod:** Vector clip → Pipetta mód.
 

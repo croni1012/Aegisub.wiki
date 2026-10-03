@@ -1,4 +1,4 @@
-[Új funkciók](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s) · [English](https://github.com/croni1012/Aegisub/wiki/Glitch-effect)
+[Új funkciók](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s)
 
 **Hol találod:** Formázás → Glitch effekt.
 

@@ -1,4 +1,4 @@
-[New features](https://github.com/croni1012/Aegisub/wiki/Introduction) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Sz%C3%ADnkijel%C3%B6l%C3%A9s-egy-gyorsgombbal)
+[New features](https://github.com/croni1012/Aegisub/wiki/Home)
 
 **Where to find it:** Video preview; shortcuts assigned to the color picker commands.
 
@@ -30,4 +30,4 @@ Sampling, magnified view, and scene-aligned color transitions.
 
 - [Eyedropper mode](https://github.com/croni1012/Aegisub/wiki/Pipette-mode-for-complex-selections)
 
-[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Introduction)
+[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Home)

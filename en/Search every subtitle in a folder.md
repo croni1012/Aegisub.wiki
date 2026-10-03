@@ -1,4 +1,4 @@
-[New features](https://github.com/croni1012/Aegisub/wiki/Introduction) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Keres%C3%A9s-mapp%C3%A1ban)
+[New features](https://github.com/croni1012/Aegisub/wiki/Home)
 
 **Where to find it:** Edit → Find in Folder.
 
@@ -29,4 +29,4 @@ Results from multiple files with direct opening at the matching line.
 
 - [Source lines and MKV](https://github.com/croni1012/Aegisub/wiki/Source-lines-and-convenient-MKV-loading)
 
-[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Introduction)
+[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Home)

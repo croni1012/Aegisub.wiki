@@ -1,4 +1,4 @@
-[Új funkciók](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s) · [English](https://github.com/croni1012/Aegisub/wiki/Shapes-and-freehand-drawing)
+[Új funkciók](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s)
 
 **Hol találod:** Videó vizuális eszköztára → Alakzatok.
 

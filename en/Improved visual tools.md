@@ -1,4 +1,4 @@
-[New features](https://github.com/croni1012/Aegisub/wiki/Introduction) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Jav%C3%ADtott-vizu%C3%A1lis-eszk%C3%B6z%C3%B6k)
+[New features](https://github.com/croni1012/Aegisub/wiki/Home)
 
 **Where to find it:** Video visual toolbar.
 
@@ -27,4 +27,4 @@ Hold right-click to temporarily hide visual overlays.
 - [Transformations](https://github.com/croni1012/Aegisub/wiki/Photoshop-style-transformations)
 - [Hide subtitle lines](https://github.com/croni1012/Aegisub/wiki/Hide-all-subtitle-lines-or-masks-only)
 
-[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Introduction)
+[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Home)

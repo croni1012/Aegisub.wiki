@@ -1,4 +1,4 @@
-[New features](https://github.com/croni1012/Aegisub/wiki/Introduction) · [Magyar](https://github.com/croni1012/Aegisub/wiki/AI-review-%C3%A9s-ut%C3%B3ellen%C5%91rz%C3%A9s)
+[New features](https://github.com/croni1012/Aegisub/wiki/Home)
 
 **Where to find it:** AI → AI review / AI post-check.
 
@@ -45,4 +45,4 @@ Corrections can be accepted individually or skipped.
 
 - [Source lines and MKV](https://github.com/croni1012/Aegisub/wiki/Source-lines-and-convenient-MKV-loading)
 
-[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Introduction)
+[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Home)

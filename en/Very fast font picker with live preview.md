@@ -1,4 +1,4 @@
-[New features](https://github.com/croni1012/Aegisub/wiki/Introduction) · [Magyar](https://github.com/croni1012/Aegisub/wiki/%C3%9Aj-fontv%C3%A1laszt%C3%B3)
+[New features](https://github.com/croni1012/Aegisub/wiki/Home)
 
 **Where to find it:** Font picker in the subtitle editor.
 
@@ -34,4 +34,4 @@ Fast search, language filters, lists, and an immediate preview.
 - [Text box](https://github.com/croni1012/Aegisub/wiki/Text-box)
 - [Text editing](https://github.com/croni1012/Aegisub/wiki/Replace-text-and-turn-selections-into-comments)
 
-[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Introduction)
+[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Home)

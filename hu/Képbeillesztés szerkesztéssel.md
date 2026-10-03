@@ -1,4 +1,4 @@
-[Új funkciók](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s) · [English](https://github.com/croni1012/Aegisub/wiki/Image-insertion-with-editing)
+[Új funkciók](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s)
 
 **Hol találod:** Formázás → Képbeillesztés → Szerkesztéssel.
 

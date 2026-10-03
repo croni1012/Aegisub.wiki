@@ -1,4 +1,4 @@
-[Új funkciók](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s) · [English](https://github.com/croni1012/Aegisub/wiki/Create%2C-edit%2C-and-generate-masks-with-AI)
+[Új funkciók](https://github.com/croni1012/Aegisub/wiki/Bevezet%C3%A9s)
 
 **Hol találod:** Videó vizuális eszköztára → Maszk / Maszk szerkesztése.
 

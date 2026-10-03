@@ -1,4 +1,4 @@
-[New features](https://github.com/croni1012/Aegisub/wiki/Introduction) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Forr%C3%A1ssorok)
+[New features](https://github.com/croni1012/Aegisub/wiki/Home)
 
 **Where to find it:** File → Open MKV; source line in the editor.
 
@@ -25,4 +25,4 @@ The program can load the video and embedded subtitle together. Handling of MKV f
 - [Search subtitle folders](https://github.com/croni1012/Aegisub/wiki/Search-every-subtitle-in-a-folder)
 - [AI review and post-check](https://github.com/croni1012/Aegisub/wiki/AI-scene-review-and-full-post-check)
 
-[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Introduction)
+[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Home)

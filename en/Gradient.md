@@ -1,4 +1,4 @@
-[New features](https://github.com/croni1012/Aegisub/wiki/Introduction) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Sz%C3%ADn%C3%A1tmenet)
+[New features](https://github.com/croni1012/Aegisub/wiki/Home)
 
 **Where to find it:** Typesetting → Gradient.
 
@@ -29,4 +29,4 @@ Create, adjust, animate, and move a gradient effect.
 - [Motion and Auto motion](https://github.com/croni1012/Aegisub/wiki/Motion-and-Auto-motion)
 - [Glitch effect](https://github.com/croni1012/Aegisub/wiki/Glitch-effect)
 
-[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Introduction)
+[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Home)

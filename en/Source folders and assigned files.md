@@ -1,4 +1,4 @@
-[New features](https://github.com/croni1012/Aegisub/wiki/Introduction) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Forr%C3%A1smapp%C3%A1k)
+[New features](https://github.com/croni1012/Aegisub/wiki/Home)
 
 **Where to find it:** Settings: source folders; Subtitle → Load Attached Files.
 
@@ -17,4 +17,4 @@ Add multiple source folders and let Aegisub search them in order for a video wit
 
 - [Source lines and MKV](https://github.com/croni1012/Aegisub/wiki/Source-lines-and-convenient-MKV-loading)
 
-[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Introduction)
+[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Home)
