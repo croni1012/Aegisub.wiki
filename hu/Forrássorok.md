@@ -5,5 +5,3 @@ A funkciót a szövegdobozban lehet bekapcsolni "Forrás sor mutatása" pipával
 > Vigyázat! Más verziós Aegisubban megnyitva és mentve a feliraton elvesztődik a forrássor.
 
 ![Példa](https://raw.githubusercontent.com/wiki/croni1012/Aegisub/images/source-lines.jpg)
-
-[Vissza](https://github.com/croni1012/Aegisub/wiki/Aegisub----nyaa%27s-edition----%C3%BAtmutat%C3%B3)
