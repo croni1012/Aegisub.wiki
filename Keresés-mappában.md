@@ -5,5 +5,3 @@ Kereséskor lehet kis- és nagybetű megközelítéssel, teljes szöveggel és r
 > Forrássorokban is keres, így meg lehet találni azt, hogy egy bizonyos kifejezést hogyan fordítottuk korábban.
 
 ![Példa](https://raw.githubusercontent.com/wiki/croni1012/Aegisub/images/find-in-folder.jpg)
-
-[Vissza](https://github.com/croni1012/Aegisub/wiki/Aegisub----nyaa%27s-edition----%C3%BAtmutat%C3%B3)
