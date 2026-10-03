@@ -1,1 +1,1 @@
-[Magyar](https://github.com/croni1012/Aegisub/wiki/HU-Home) · [English](https://github.com/croni1012/Aegisub/wiki/EN-Home) · [Szerkesztés / Editing](https://github.com/croni1012/Aegisub/wiki/Editing) · [GitHub](https://github.com/croni1012/Aegisub)
+[Introduction](https://github.com/croni1012/Aegisub/wiki/) · [Editing](https://github.com/croni1012/Aegisub/wiki/Editing) · [GitHub](https://github.com/croni1012/Aegisub)

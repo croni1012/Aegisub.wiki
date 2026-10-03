@@ -1,0 +1,30 @@
+[New features](https://github.com/croni1012/Aegisub/wiki/Home) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Dark-m%C3%B3d)
+
+**Where to find it:** Settings → Interface; color settings.
+
+Dark mode can be enabled separately and includes new icons and independently customizable interface colors.
+
+- Enable the dark appearance when you need it.
+- The new icons make the interface more consistent and easier to scan.
+
+- Customize the interface colors separately.
+
+## Commands for shortcut settings
+
+- `app/options`
+
+> The separate dark-mode switch is available in builds using wxWidgets 3.3 or later.
+
+## Screenshots and demonstrations
+
+### Dark mode
+
+![Aegisub dark mode with customizable colors](https://raw.githubusercontent.com/wiki/croni1012/Aegisub/images/dark-mode.jpg)
+
+Dark mode, new icons, and custom interface colors.
+
+## Related features
+
+- [Font picker](https://github.com/croni1012/Aegisub/wiki/Very-fast-font-picker-with-live-preview)
+
+[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Home)

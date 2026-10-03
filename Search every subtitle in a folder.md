@@ -1,0 +1,32 @@
+[New features](https://github.com/croni1012/Aegisub/wiki/Home) · [Magyar](https://github.com/croni1012/Aegisub/wiki/Keres%C3%A9s-mapp%C3%A1ban)
+
+**Where to find it:** Edit → Find in Folder.
+
+Search subtitle files recursively in a folder and open a result directly at the matching line.
+
+- Search subtitle text and source lines, using whole-word matching or regular expressions.
+- Include or exclude styles.
+
+- English source lines appear alongside translations.
+
+**Example**
+
+In a long series, quickly find how a recurring name or phrase was translated in earlier episodes.
+
+## Commands for shortcut settings
+
+- `edit/find_in_folder`
+
+## Screenshots and demonstrations
+
+### Recursive search across subtitle files
+
+![Find in Folder window with subtitle results](https://raw.githubusercontent.com/wiki/croni1012/Aegisub/images/find-in-folder.jpg)
+
+Results from multiple files with direct opening at the matching line.
+
+## Related features
+
+- [Source lines and MKV](https://github.com/croni1012/Aegisub/wiki/Source-lines-and-convenient-MKV-loading)
+
+[Back to the feature index](https://github.com/croni1012/Aegisub/wiki/Home)
