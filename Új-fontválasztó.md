@@ -16,5 +16,3 @@ A meglévő fontválasztó le lett cserélve egy újra, mely a sorban az `fn` go
 
 ![Példa](https://raw.githubusercontent.com/wiki/croni1012/Aegisub/images/font-picker.jpg)
 ![Példa - beállítások](https://raw.githubusercontent.com/wiki/croni1012/Aegisub/images/font-picker2.jpg)
-
-[Vissza](https://github.com/croni1012/Aegisub/wiki/Aegisub----nyaa%27s-edition----%C3%BAtmutat%C3%B3)
